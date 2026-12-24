@@ -60,18 +60,18 @@
 
 | # | 项目 Repository | 简介 Description | 语言 Lang | ⭐ 今日 Today |
 |:-:|:--|:--|:-:|--:|
-| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… | Python | +2,518 |
-| 2 | [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… | Python | +2,312 |
-| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | A high-performance distributed file system designed to address the challenges of AI train… | C++ | +568 |
-| 4 | [google/skills](https://github.com/google/skills) | Agent Skills for Google products and technologies | Python | +117 |
-| 5 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core a… | Python | +828 |
-| 6 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | "Vibe-Trading: Your Personal Trading Agent" | Python | +838 |
-| 7 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | the LLM vulnerability scanner | Python | +1,025 |
-| 8 | [google-research/harness2](https://github.com/google-research/harness2) | - | Python | +510 |
-| 9 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revie… | Go | +63 |
-| 10 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | The #1 Open Source Pentest Harness | TypeScript | +1,089 |
+| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables t… | Python | +14 |
+| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Data validation using Python type hints | Python | +34 |
+| 3 | [apache/kafka](https://github.com/apache/kafka) | Apache Kafka - A distributed event streaming platform | Java | +17 |
+| 4 | [solidjs/solid](https://github.com/solidjs/solid) | A declarative, efficient, and flexible JavaScript library for building user interfaces. | TypeScript | +1 |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | web development for the rest of us | JavaScript | +24 |
+| 6 | [golang/go](https://github.com/golang/go) | The Go programming language | Go | +45 |
+| 7 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Pyt… | C++ | +5 |
+| 8 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | A high-throughput and memory-efficient inference and serving engine for LLMs | Python | +55 |
+| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | Fair-code workflow automation platform with native AI capabilities. Combine visual buildi… | TypeScript | +139 |
+| 10 | [electron/electron](https://github.com/electron/electron) | Build cross-platform desktop apps with JavaScript, HTML, and CSS | C++ | +17 |
 
-<sub>🕒 更新于 Updated: 2026-12-23 14:57 (UTC+8) · 数据来源 Source: [github.com/trending](https://github.com/trending) · 由 [gh-trending-digest](https://github.com/imissshe/gh-trending-digest) 自动生成</sub>
+<sub>🕒 更新于 Updated: 2026-12-24 15:12 (UTC+8) · 数据来源 Source: [github.com/trending](https://github.com/trending) · 由 [gh-trending-digest](https://github.com/imissshe/gh-trending-digest) 自动生成</sub>
 
 <!-- TRENDING:END -->
 
