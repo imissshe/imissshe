@@ -60,18 +60,18 @@
 
 | # | 项目 Repository | 简介 Description | 语言 Lang | ⭐ 今日 Today |
 |:-:|:--|:--|:-:|--:|
-| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI… | Python | +1,276 |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole… | Python | +512 |
-| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across mult… | Python | +1,299 |
-| 4 | [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools: | C++ | +207 |
-| 5 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Curs… | Python | +1,380 |
-| 6 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | - | TypeScript | +253 |
-| 7 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | TypeScript | +938 |
-| 8 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revie… | Go | +433 |
-| 9 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and reproduce Gemini model demos | JavaScript | +740 |
-| 10 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agen… | Python | +906 |
+| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你专属的新闻雷达 | Python | +1,579 |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole… | Python | +770 |
+| 3 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTub… | Python | +1,913 |
+| 4 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding Lin… | Python | +675 |
+| 5 | [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools: | C++ | +649 |
+| 6 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for y… | Python | +963 |
+| 7 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and reproduce Gemini model demos | JavaScript | +504 |
+| 8 | [openai/whisper](https://github.com/openai/whisper) | Robust Speech Recognition via Large-Scale Weak Supervision | Python | +204 |
+| 9 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles… | Python | +227 |
+| 10 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | We're rebuilding and open-sourcing the world’s software from scratch. | JavaScript | +1,529 |
 
-<sub>🕒 更新于 Updated: 2026-12-27 14:56 (UTC+8) · 数据来源 Source: [github.com/trending](https://github.com/trending) · 由 [gh-trending-digest](https://github.com/imissshe/gh-trending-digest) 自动生成</sub>
+<sub>🕒 更新于 Updated: 2026-12-28 15:52 (UTC+8) · 数据来源 Source: [github.com/trending](https://github.com/trending) · 由 [gh-trending-digest](https://github.com/imissshe/gh-trending-digest) 自动生成</sub>
 
 <!-- TRENDING:END -->
 
